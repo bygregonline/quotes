@@ -220,3 +220,5 @@ Lee algo escrito por una gran mente.
 Recuerda que lo que no sabes es más importante que lo que ya sabes.
 Ten cuidado con la sabiduría que no te has ganado.
 Nunca se te olvide de donde vienes por si algun dia necesitas volver.
+No quiero vivir en un mundo sin catedrales Necesito su belleza y su grandeza Las necesito contra la vulgaridad del mundo Pero hay otro mundo en el que no deseo vivir Un mundo en el que el pensamiento independiente es despreciado Y las cosas que mas aprecio denunciadas como un pecado Un mundo donde nuestro amor es exigido por tiranos opresores y asesinos
+
